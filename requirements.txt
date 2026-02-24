@@ -1,0 +1,9 @@
+torch
+torchvision
+pandas
+Pillow
+tqdm
+numpy
+editdistance
+onnxruntime
+opencv-python

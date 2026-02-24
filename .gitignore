@@ -1,0 +1,12 @@
+# Data Folders
+data/
+
+# Model Weights
+*.pth
+*.onnx
+
+# Python Cache
+__pycache__/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
